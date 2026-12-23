@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,,,,
-T02,Missing or empty input,,,,
-T03,Constraint violation,,,,
+T01,Normal input (T08),Output = 1,Output = 1,PASS,task04-simulation-results.png
+T02,Missing input,Input rejected,Input rejected,PASS,task04-python-validation.png
+T03,Constraint violation (input_a=2),Invalid input rejected,Invalid input rejected,PASS,task04-python-validation.png
