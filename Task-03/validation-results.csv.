@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal binary inputs (16 test cases),All outputs match expected values,All outputs match expected values,PASS,task03-simulation-results2.png
+T01,Normal binary inputs (16 test cases),All outputs match expected values,All outputs match expected values,PASS,task03-simulation-results1.png and task03-simulation-results2.png
 T02,Missing input value,Input rejected,Input rejected,PASS,Python validation evidence
 T03,Invalid binary value input_a=2,Input rejected,Input rejected,PASS,Python validation evidence
