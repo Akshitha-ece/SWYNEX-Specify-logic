@@ -1,5 +1,5 @@
 
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,1,1,PASS,simulation-results.png
-T02,Missing or empty input,REJECTED,Not tested,NOT TESTED,Pending input validation
-T03,Constraint violation (input_a=2),REJECTED,Not tested,NOT TESTED,Pending input validation
+T01,Normal input,ACCEPTED,ACCEPTED,PASS,Python validation output
+T02,Missing or empty input,REJECTED,REJECTED,PASS,Python validation output
+T03,Constraint violation (input_a=2),REJECTED,REJECTED,PASS,Python validation output
