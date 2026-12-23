@@ -38,8 +38,30 @@ Simulation result:
 - Total combinations tested: 16
 - Total errors: 0
 - Result: All 16 combinations matched the expected Boolean expression.
+  
 
-## 6. Repository Files
+## 6. Input Data Validation
+
+A Python validation script was created to check the input data before processing.
+
+Three validation cases were tested:
+
+| Test | Description | Result |
+|---|---|---|
+| T01 | Normal binary input | ACCEPTED |
+| T02 | Missing input | REJECTED |
+| T03 | Invalid binary value (2) | REJECTED |
+
+All three Python input-validation tests produced the expected results.
+
+Evidence: `python-validation-results.png`
+
+## 7. Additional Files
+
+- validate_inputs.py – Python input validation script.
+- python-validation-results.png – Python validation evidence.
+
+## 8. Repository Files
 
 - truth-table.csv – Input combinations and expected outputs.
 - logic-specification.md – Logic specification and design assumptions.
@@ -48,7 +70,7 @@ Simulation result:
 - testbench.v – Testbench for functional verification.
 - simulation-results.png – Simulation evidence.
 
-## 7. Assumptions and Limitations
+## 9. Assumptions and Limitations
 
 The design is treated as combinational because no clock signal is specified in the supplied practice dataset.
 
@@ -56,6 +78,6 @@ The reset input is treated as active HIGH because reset = 1 forces the expected 
 
 Missing and non-binary input validation is separate from the four-input hardware logic simulation and remains to be verified.
 
-## 8. Conclusion
+## 10. Conclusion
 
 The controller logic was implemented in Verilog HDL and functionally simulated for all 16 possible binary input combinations. All combinations matched the expected Boolean expression, with zero simulation errors.
