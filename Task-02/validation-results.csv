@@ -1,0 +1,5 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal binary input,Correct logic output,1,PASS,Verilog simulation screenshot
+T02,Missing input,REJECTED,REJECTED,PASS,Python validation screenshot
+T03,Invalid binary value input_a=2,REJECTED,REJECTED,PASS,Python validation screenshot
