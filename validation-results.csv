@@ -1,5 +1,5 @@
 
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,1,Pending,Pending,Pending simulation
-T02,Missing or empty input,REJECTED,Pending,Pending,Pending validation log
-T03,Constraint violation (input_a=2),REJECTED,Pending,Pending,Pending validation log
+T01,Normal input,1,1,PASS,simulation-results.png
+T02,Missing or empty input,REJECTED,Not tested,NOT TESTED,Pending input validation
+T03,Constraint violation (input_a=2),REJECTED,Not tested,NOT TESTED,Pending input validation
